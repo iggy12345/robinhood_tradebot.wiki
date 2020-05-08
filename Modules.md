@@ -16,7 +16,7 @@ The database structure looks like this
 
 ![db_architecture](https://github.com/iggy12345/robinhood_tradebot/blob/master/docs/images/db_architecture.png)
 
-There are 7 tables in total
+There are 7 tables in total, each of these tables had a descriptor class, which are in the [objects](../objects) directory.
 
 - **Stocks**: Describes a list of quoted stocks and their ask/bid price/sizes, but it does not include information about how many stocks the user owns. Its properties include:
   - *acronym*: string
