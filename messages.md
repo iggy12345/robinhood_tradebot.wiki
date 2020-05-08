@@ -32,3 +32,5 @@ By default messages are setup to call `messagename_msg()` whenever a message is 
 ### Basic Operation
 
 ![architecture image](https://github.com/iggy12345/robinhood_tradebot/blob/master/docs/images/Messaging_architecture.png)
+
+As you can see just about everything in this project operates off of this architecture.
