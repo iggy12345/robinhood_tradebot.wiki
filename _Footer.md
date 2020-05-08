@@ -1,1 +1,1 @@
-[Home](https://github.com/iggy12345/robinhood_tradebot/wiki) [api reference](./api_ref)
+[Home](https://github.com/iggy12345/robinhood_tradebot/wiki) | [API Reference](./api_ref)
