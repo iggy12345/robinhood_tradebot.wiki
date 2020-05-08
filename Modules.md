@@ -14,7 +14,7 @@ As you can see, there are a lot of moving parts in this project, so I'm going to
 
 The database structure looks like this
 
-![db_architecture](TODO)
+![db_architecture](https://github.com/iggy12345/robinhood_tradebot/blob/master/docs/images/db_architecture.png)
 
 There are 7 tables in total
 
