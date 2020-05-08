@@ -4,7 +4,7 @@ This document is going to breakdown the following figure
 
 As you can see, there are a lot of moving parts in this project, so I'm going to break it down into several steps, first, though, if you haven't read the article on how all of these modules operate, you should probably start [there](./messages):
 
-1. The Database and the Vault
+1. [The Database and the Vault](#The-Database)
 2. Trade Controller
 3. Data Monitor
 4. Timers
