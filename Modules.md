@@ -51,3 +51,7 @@ There are 7 tables in total, each of these tables had a descriptor class, which 
 - **BalanceLedger**: This table describes changes in the account balance over time.
   - *balance*: float
   - *date*: date
+
+### [The Vault](#The-Vault)
+
+The Vault object is a singleton, that monitors and wraps the functionality of the SQL database. You can send `Message` objects to it in order to execute SQL queries. [`source`](https://github.com/iggy12345/robinhood_tradebot/blob/master/tradebot/controllers/stock_vault.py)
