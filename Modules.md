@@ -75,7 +75,7 @@ The Data Monitor is a module that monitors stock quotes and updates ask/bid pric
  There are 3 things you should be aware of when it comes to timers, these classes control how often the `StockMonitor` checks the prices of stocks,
   and can be used for other purposes as well, as you see fit. These are their interactions and inheritance
 
-![timer_architecture](https://github.com/iggy12345/robinhood_tradebot/tree/master/docs/images/timer_architecture.png)
+![timer_architecture](https://github.com/iggy12345/robinhood_tradebot/blob/master/docs/images/timer_architecture.png)
   
  ### [Timer](https://github.com/iggy12345/robinhood_tradebot/blob/master/tradebot/controllers/timer.py)
  
