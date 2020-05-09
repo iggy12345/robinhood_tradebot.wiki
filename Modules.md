@@ -56,7 +56,7 @@ There are 7 tables in total, each of these tables had a descriptor class, which 
 
 There are a number of modules in this project that all work together to accomplish the target goal of trading stocks, their interactions look like this:
 
-![controller_architecture](https://github.com/iggy12345/robinhood_tradebot/tree/master/docs/images/controller_architecture.png)
+![controller_architecture](https://github.com/iggy12345/robinhood_tradebot/blob/master/docs/images/controller_architecture.png)
 
 ## [The Vault](#The-Vault)
 
