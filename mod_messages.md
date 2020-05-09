@@ -17,7 +17,7 @@ This page contains a directory of every [Message](https://github.com/iggy12345/r
   - *update_stock*: Takes a `StockUpdateDescriptor` object and updates the given `Stock` to reflect those changes.
   - *update_monitor*: Takes a `Stock` object and updates the contents of the given `Stock` object in the `Stocks` table.
   - *add_transaction*: Takes a `StockTransaction` object and inserts it into the `StockTransactions` table **Warning**: This cannot be undone
-  - *add_balance_update*: Takes a `BalanceUpdateDescriptor` and adds it to the `BalanceLedger` table
+  - *add_balance_update*: Takes a `BalanceUpdateDescriptor` and adds it to the `BalanceLedger` table **Warning**: This cannot be undone
   - *add_limit*: Adds a limit to the `StockLimits` table
   - *update_limit*: Replaces the contents of a `LimitDescriptor` int he `StockLimits` table with the given `LimitDescriptor`
 
