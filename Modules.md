@@ -54,30 +54,30 @@ There are 7 tables in total, each of these tables had a descriptor class, which 
 
 ## [The Vault](#The-Vault)
 
-The Vault object is a singleton, that monitors and wraps the functionality of the SQL database. You can send `Message` objects to it in order to execute SQL queries. [`source`](https://github.com/iggy12345/robinhood_tradebot/blob/master/tradebot/controllers/stock_vault.py)
+The Vault object is a singleton, that monitors and wraps the functionality of the SQL database. You can send `Message` objects to it in order to execute SQL queries. [[source]](https://github.com/iggy12345/robinhood_tradebot/blob/master/tradebot/controllers/stock_vault.py)
 
 ## [Trade Controller](#Trade-Controller)
 
-The Trade Controller is a module that controls, you guessed it, trading, it monitors the account balance and takes triggers from the `DataMonitor` to either buy or sell target stock, it generates `StockTransaction`s which are documented by the `Vault`
+The Trade Controller is a module that controls, you guessed it, trading, it monitors the account balance and takes triggers from the `DataMonitor` to either buy or sell target stock, it generates `StockTransaction`s which are documented by the `Vault`. [[source]](https://github.com/iggy12345/robinhood_tradebot/blob/master/tradebot/controllers/tradecontroller.py)
 
 ## [Data Monitor](#Data-Monitor)
 
-The Data Monitor is a module that monitors stock quotes and updates ask/bid prices and sizes as they change, it also monitors stock limits and triggers the `Trade Controller` when stocks need to be bought or sold.
+The Data Monitor is a module that monitors stock quotes and updates ask/bid prices and sizes as they change, it also monitors stock limits and triggers the `Trade Controller` when stocks need to be bought or sold. [[source]](https://github.com/iggy12345/robinhood_tradebot/blob/master/tradebot/controllers/monitor.py)
 
 ## [Timers](#Timers)
  
  There are 3 things you should be aware of when it comes to timers, these classes control how often the `StockMonitor` checks the prices of stocks,
   and can be used for other purposes as well, as you see fit.
   
- ### [Timer](./tradebot/controllers/timer.py)
+ ### [Timer](https://github.com/iggy12345/robinhood_tradebot/blob/master/tradebot/controllers/timer.py)
  
  This is your average, everyday timer, it sends out a `Message` once every `interval` seconds.
  
- ### [MarketTimer](./tradebot/controllers/timer.py)
+ ### [MarketTimer](https://github.com/iggy12345/robinhood_tradebot/blob/master/tradebot/controllers/timer.py)
  
  This is an extension of the `Timer` class, it automatically pauses during aftermarket hours and on weekends.
  
- ### [TimerRelay](./tradebot/adapters/timer_relay.py)
+ ### [TimerRelay](https://github.com/iggy12345/robinhood_tradebot/blob/master/tradebot/adapters/timer_relay.py)
  
  This baby is important, it allows you transform a `Timer` `Message` into a different `Message`. Quite handy.
  
