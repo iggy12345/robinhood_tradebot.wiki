@@ -52,6 +52,12 @@ There are 7 tables in total, each of these tables had a descriptor class, which 
   - *balance*: float
   - *date*: date
 
+# [Controllers](#Controllers)
+
+There are a number of modules in this project that all work together to accomplish the target goal of trading stocks, their interactions look like this:
+
+![controller_architecture](https://github.com/iggy12345/robinhood_tradebot/tree/master/docs/images/controller_architecture.png)
+
 ## [The Vault](#The-Vault)
 
 The Vault object is a singleton, that monitors and wraps the functionality of the SQL database. You can send `Message` objects to it in order to execute SQL queries. [[source]](https://github.com/iggy12345/robinhood_tradebot/blob/master/tradebot/controllers/stock_vault.py)
@@ -67,7 +73,9 @@ The Data Monitor is a module that monitors stock quotes and updates ask/bid pric
 ## [Timers](#Timers)
  
  There are 3 things you should be aware of when it comes to timers, these classes control how often the `StockMonitor` checks the prices of stocks,
-  and can be used for other purposes as well, as you see fit.
+  and can be used for other purposes as well, as you see fit. These are their interactions and inheritance
+
+![timer_architecture](https://github.com/iggy12345/robinhood_tradebot/tree/master/docs/images/timer_architecture.png)
   
  ### [Timer](https://github.com/iggy12345/robinhood_tradebot/blob/master/tradebot/controllers/timer.py)
  
